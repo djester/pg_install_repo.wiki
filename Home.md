@@ -25,4 +25,4 @@ Configuration files of installed software you could find in etc directory. You s
 
 I recommend to install __libevent__ and __tmux__ first.
 __tmux__ is a powerfull terminal muliplexer that allow you to attach and to deattach to your session on server and use multiple window into it. It's highly recomended tool for any *NIX administrator.
-After it other software could be installed from __PostgreSQL__.
+After it other software could be installed from __tmux__.
